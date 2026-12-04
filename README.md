@@ -25,7 +25,7 @@ I build Python tools and ML systems. Lately I keep coming back to the same quest
 ## B-side
 
 - **[Mime AI](https://github.com/valid22/InterfaceAI-Mime)** · A prototype that learns workflows by exploring mock desktop and web apps, then replays them with a human in the loop.
-- **[RiboSense](https://ribo.itsdote.tech)** · A web interface for exploring riboswitch annotations in genomic sequences.
+- **[RiboSense](https://ribo.itsdote.tech)** · A web demo of an RNN-BiLSTM machine learning pipeline for detecting and annotating riboswitches in genomic sequences.
 - **[Project Skill](https://github.com/valid22/project-skill)** · My Python playground for player ratings and matchmaking.
 - **[VALORANT Player Intelligence](https://github.com/valid22/valo-player-intel)** · I clustered player behavior in pro and public matches and tested whether those patterns helped predict wins.
 
