@@ -22,27 +22,43 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects: Applied ML and ML engineering."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects: Applied ML and ML engineering. LLM Agents, Ranking &#38; Recommenders, Deep Learning &#38; Edge ML, Multimodal AI."></picture>
 </p>
 
 <p align="center">
-<a href="https://github.com/valid22/InterfaceAI-Mime"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="MimeAI: Vision agent that learns an app task once, then replays it with no LLM calls and human approval on risky steps. Python, LLM Agents. vision agent, replay, human in the loop."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/domain-1-dark.svg"><img src="profile/cards/domain-1-light.svg" width="100%" alt="LLM Agents"></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/valid22/InterfaceAI-Mime"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="MimeAI: Vision agent that learns an app task once, then replays it with no LLM calls and human approval on risky steps. Python, Computer-Use Agents. vision agent, replay, human in the loop."></picture></a>
 <a href="https://github.com/valid22/SDx-v0"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="AI-IaaS: Agents turn cloud requirements into architectures, refined for cost and security. Won Most Technical App at SDx. Python, Multi-Agent LLM. orchestration, cloud, Pydantic."></picture></a>
 </p>
 
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/domain-2-dark.svg"><img src="profile/cards/domain-2-light.svg" width="100%" alt="Ranking &#38; Recommenders"></picture>
+</p>
+
+<p align="center">
 <a href="https://gamma.app/docs/r1ccblzos3iiiv7"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Twitch Recommender: Predicts the next live channel a viewer joins. 0.87 HitRate@10 offline on channels new to the viewer. Python, Ranking. recommenders, temporal validation."></picture></a>
-<a href="https://github.com/APalaniaLab/RiboSense"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="RiboSense: Detects riboswitches in genomic sequences with a BiLSTM trained from scratch. Python, Deep Learning. TensorFlow, BiLSTM, genomics."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Goodreads Recommender: Personal project that ranks a reader&#39;s next book by blending BPR, ALS and item transitions. Python, Ranking. BPR, ALS, recommenders."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="Edge Face Recognition: Hackathon build on an Arduino UNO Q that detects and recognizes faces on the device, using only its CPU. Python, Edge ML. ONNX Runtime, edge inference, computer vision."></picture>
-<a href="https://devpost.com/software/synapse-v58wox"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg"><img src="profile/cards/project-6-light.svg" width="49%" alt="Synapse: Turns voice and hand gestures into interactive graphs and 3D scenes through LLM tool calls. TypeScript, Multimodal AI. tool calling, voice, hand tracking."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/domain-3-dark.svg"><img src="profile/cards/domain-3-light.svg" width="100%" alt="Deep Learning &#38; Edge ML"></picture>
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/posts/dote10110_futureinterfaces-hci-generativeai-activity-7431958746538409984-q24L"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-7-dark.svg"><img src="profile/cards/project-7-light.svg" width="49%" alt="VisionCart: Smart glasses demo for remote shopping over live video and voice. Third place at Future Interfaces. Multimodal AI. computer vision, voice, smart glasses."></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-8-dark.svg"><img src="profile/cards/project-8-light.svg" width="49%" alt="Goodreads Recommender: Personal project that ranks a reader&#39;s next book by blending BPR, ALS and item transitions. Python, Ranking. BPR, ALS, recommenders."></picture>
+<a href="https://github.com/APalaniaLab/RiboSense"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="RiboSense: Detects riboswitches in genomic sequences with a BiLSTM trained from scratch. Python, Deep Learning. TensorFlow, BiLSTM, genomics."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg"><img src="profile/cards/project-6-light.svg" width="49%" alt="Edge Face Recognition: Hackathon build on an Arduino UNO Q that detects and recognizes faces on the device, using only its CPU. Python, Edge ML. ONNX Runtime, edge inference, computer vision."></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/domain-4-dark.svg"><img src="profile/cards/domain-4-light.svg" width="100%" alt="Multimodal AI"></picture>
+</p>
+
+<p align="center">
+<a href="https://devpost.com/software/synapse-v58wox"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-7-dark.svg"><img src="profile/cards/project-7-light.svg" width="49%" alt="Synapse: Turns voice and hand gestures into interactive graphs and 3D scenes through LLM tool calls. TypeScript, Multimodal AI. tool calling, voice, hand tracking."></picture></a>
+<a href="https://www.linkedin.com/posts/dote10110_futureinterfaces-hci-generativeai-activity-7431958746538409984-q24L"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-8-dark.svg"><img src="profile/cards/project-8-light.svg" width="49%" alt="VisionCart: Smart glasses demo for remote shopping over live video and voice. Third place at Future Interfaces. Multimodal AI. computer vision, voice, smart glasses."></picture></a>
 </p>
 
 <p align="center">

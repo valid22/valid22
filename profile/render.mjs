@@ -12,6 +12,14 @@ const config = JSON.parse(await readFile(here('config.json'), 'utf8'));
 const paletteName = process.env.PALETTE || config.palette;
 const palette = config.palettes[paletteName];
 if (!palette) throw new Error(`Unknown palette "${paletteName}". Choose one of: ${Object.keys(config.palettes).join(', ')}`);
+// "grouped" shows every project under its domain, "top" only the first four in the config.
+const layout = process.env.LAYOUT || config.projectLayout;
+if (!['grouped', 'top'].includes(layout)) throw new Error(`Unknown projectLayout "${layout}". Choose grouped or top.`);
+const grouped = layout === 'grouped';
+const domains = grouped ? [...new Set(config.projects.map((p) => p.domain ?? 'More'))] : [];
+const projects = grouped
+  ? domains.flatMap((d) => config.projects.filter((p) => (p.domain ?? 'More') === d))
+  : config.projects.slice(0, 4);
 const fonts = {
   400: await readFile(here('fonts/JetBrainsMono-Regular.ttf')),
   700: await readFile(here('fonts/JetBrainsMono-Bold.ttf')),
@@ -643,22 +651,51 @@ function streak(theme, data) {
 }
 
 /** A small strip of contribution squares for decoration. It carries no data. */
-function strip(card, right, y, cols, rows, pitch, seed, delay = 0.1) {
+function strip(card, right, y, cols, rows, pitch, seed, { delay = 0.1, shade } = {}) {
   const rand = random(seed);
   for (const col of range(cols))
     for (const row of range(rows)) {
       const level = Math.min(4, Math.floor(rand() * (0.6 + (col / cols) * 4.6)));
       const x = right - (cols - col) * pitch + pitch * 0.16;
       card.add(card.square(x, y + row * pitch, pitch * 0.84, card.sq[0], { r: 3 }));
-      if (level) card.add(card.square(x, y + row * pitch, pitch * 0.84, card.sq[level], { r: 3, delay: delay + col * 0.06 + row * 0.05 }));
+      if (level) card.add(card.square(x, y + row * pitch, pitch * 0.84, shade ? mix(card.sq[0], shade, 0.25 + level * 0.1875) : card.sq[level], { r: 3, delay: delay + col * 0.06 + row * 0.05 }));
     }
 }
 
+/** Each domain keeps one shade, on the map, its heading and its projects. */
+const domainShade = (sq, i) => sq[[4, 2, 3, 1][i % 4]];
+
 function projectsHeading(theme) {
-  const card = new Card('projects', FULL, 96, theme, { label: ALT.projects });
-  card.add(card.square(PAD, 39, 18, card.sq[3]), card.text(PAD + 32, 56, 'Projects', { size: 24, weight: 700 }));
-  card.add(card.text(PAD + 32 + textWidth('Projects ', 24) + 10, 56, config.projectsHeading, { size: 20, fill: card.c.muted }));
-  strip(card, FULL - PAD, 22, 24, 3, 18, 5);
+  const card = new Card('projects', FULL, grouped ? 74 + Math.ceil(domains.length / 4) * 92 : 96, theme, { label: ALT.projects });
+  const { sq, c } = card;
+  card.add(card.square(PAD, 39, 18, sq[3]), card.text(PAD + 32, 56, 'Projects', { size: 24, weight: 700 }));
+  card.add(card.text(PAD + 32 + textWidth('Projects ', 24) + 10, 56, config.projectsHeading, { size: 20, fill: c.muted }));
+  if (!grouped) {
+    strip(card, FULL - PAD, 22, 24, 3, 18, 5);
+    return card;
+  }
+  const gap = 24;
+  const width = (FULL - 2 * PAD - 3 * gap) / 4;
+  const count = 15;
+  const pitch = (width + 3) / count;
+  domains.forEach((domain, i) => {
+    const x = PAD + (i % 4) * (width + gap);
+    const y = 88 + Math.floor(i / 4) * 92;
+    for (const k of range(count)) {
+      card.add(card.square(x + k * pitch, y, pitch - 3, sq[0], { r: 3 }));
+      card.add(card.square(x + k * pitch, y, pitch - 3, domainShade(sq, i), { r: 3, delay: 0.2 + i * 0.6 + k * 0.04 }));
+    }
+    const label = fit(domain, width, 18, 14);
+    card.add(card.text(x, y + 44, label.text, { size: label.size, weight: 700 }));
+  });
+  return card;
+}
+
+function domainHeading(theme, domain, i) {
+  const card = new Card(`domain-${i + 1}`, FULL, 68, theme, { label: domain });
+  const shade = domainShade(card.sq, i);
+  card.add(card.square(PAD, 24, 20, shade), card.text(PAD + 34, 41, domain, { size: 22, weight: 700 }));
+  strip(card, FULL - PAD, 17, 30, 2, 18, 50 + i, { shade });
   return card;
 }
 
@@ -673,7 +710,8 @@ function project(theme, p, i) {
   const pad = 32;
   const title = fit(p.name, HALF - 2 * pad - 140, 25, 19);
   card.add(card.text(pad, 58, title.text, { size: title.size, weight: 700 }));
-  strip(card, HALF - pad, 32, 7, 2, 17, 31 + i * 7);
+  const shade = grouped ? domainShade(sq, domains.indexOf(p.domain ?? 'More')) : undefined;
+  strip(card, HALF - pad, 32, 7, 2, 17, 31 + i * 7, { shade });
   wrap(p.description, HALF - 2 * pad, 19, 3).forEach((line, k) => card.add(card.text(pad, 102 + k * 29, line, { size: 19, fill: c.muted })));
   let x = pad;
   p.tags.forEach((tag, k) => {
@@ -689,7 +727,9 @@ function project(theme, p, i) {
     bx += 22 + textWidth(label, 17) + 26;
   };
   if (p.language) bottom(p.language, palette.grayscale ? sq[2] : LANGUAGE_COLORS[p.language] ?? sq[2], 400, c.muted);
-  if (p.focus) bottom(p.focus, theme === 'light' ? sq[3] : sq[4], 700, c.text);
+  // Under a domain heading the focus is only worth repeating when it tells the projects apart.
+  const peers = projects.filter((q) => q.domain === p.domain);
+  if (p.focus && (!grouped || peers.some((q) => q.focus !== p.focus))) bottom(p.focus, theme === 'light' ? sq[3] : sq[4], 700, c.text);
   return card;
 }
 
@@ -742,7 +782,7 @@ const ALT = {
   stats: `${sampleNote}GitHub stats: ${statList(data).map(([l, v]) => `${fmt(v)} ${l}`).join(', ')}.`,
   languages: `${sampleNote}Languages: ${languageShares(data.languages).map((s) => `${s.name} ${s.squares || '<1'}%`).join(', ')}.`,
   streak: `${sampleNote}${plural(data.calendar.total, 'contribution')} in the last year. Current streak: ${plural(streaks.current.days, 'day')} (${streaks.current.dates}). Longest streak: ${plural(streaks.longest.days, 'day')} (${streaks.longest.dates}).`,
-  projects: `Projects: ${config.projectsHeading}.`,
+  projects: `Projects: ${config.projectsHeading}.${grouped ? ` ${domains.join(', ')}.` : ''}`,
   footer: 'git push origin main. Everything up-to-date.',
 };
 
@@ -754,7 +794,7 @@ const written = new Set();
 for (const theme of ['light', 'dark']) {
   const cards = [
     header(theme, portrait), about(theme), stack(theme), stats(theme, data), languages(theme, data), streak(theme, data), projectsHeading(theme),
-    ...config.projects.map((p, i) => project(theme, p, i)), ...config.links.map((l, i) => link(theme, l, i)), footer(theme),
+    ...domains.map((d, i) => domainHeading(theme, d, i)), ...projects.map((p, i) => project(theme, p, i)), ...config.links.map((l, i) => link(theme, l, i)), footer(theme),
   ];
   for (const card of cards) {
     await card.save();
@@ -769,7 +809,10 @@ const picture = (file, alt, width, href) => {
   return href ? `<a href="${esc(href)}">${img}</a>` : img;
 };
 const row = (...items) => `<p align="center">\n${items.join('\n')}\n</p>\n`;
-const projectCards = config.projects.map((p, i) => picture(`project-${i + 1}`, projectAlt(p), '49%', p.url));
+const pairs = (items) => {
+  const cards = items.map((p) => picture(`project-${projects.indexOf(p) + 1}`, projectAlt(p), '49%', p.url));
+  return range(Math.ceil(cards.length / 2)).map((i) => row(...cards.slice(i * 2, i * 2 + 2)));
+};
 const readme = [
   '<!-- Made by profile/render.mjs. Edit profile/config.json instead of this file. -->\n',
   row(picture('header', ALT.header, '100%')),
@@ -778,7 +821,9 @@ const readme = [
   row(picture('stats', ALT.stats, '49%'), picture('languages', ALT.languages, '49%')),
   row(picture('streak', ALT.streak, '100%')),
   row(picture('projects', ALT.projects, '100%')),
-  ...range(Math.ceil(projectCards.length / 2)).map((i) => row(...projectCards.slice(i * 2, i * 2 + 2))),
+  ...(grouped
+    ? domains.flatMap((d, i) => [row(picture(`domain-${i + 1}`, d, '100%')), ...pairs(projects.filter((p) => (p.domain ?? 'More') === d))])
+    : pairs(projects)),
   row(...config.links.map((l, i) => picture(`link-${i + 1}`, l.label, '23%', l.url))),
   row(picture('footer', ALT.footer, '100%')),
 ].join('\n');

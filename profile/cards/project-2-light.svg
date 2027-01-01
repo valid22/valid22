@@ -16,24 +16,24 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-variant-ligatu
 <rect x="481.72" y="49" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
 <rect x="498.72" y="32" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
 <rect x="498.72" y="49" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
-<rect x="498.72" y="49" width="14.28" height="14.28" rx="3" fill="#F9CF9F" class="pop d11"/>
+<rect x="498.72" y="49" width="14.28" height="14.28" rx="3" fill="#899f9d" class="pop d11"/>
 <rect x="515.72" y="32" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
-<rect x="515.72" y="32" width="14.28" height="14.28" rx="3" fill="#F9CF9F" class="pop d11"/>
+<rect x="515.72" y="32" width="14.28" height="14.28" rx="3" fill="#899f9d" class="pop d11"/>
 <rect x="515.72" y="49" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
 <rect x="532.72" y="32" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
-<rect x="532.72" y="32" width="14.28" height="14.28" rx="3" fill="#F9CF9F" class="pop d14"/>
+<rect x="532.72" y="32" width="14.28" height="14.28" rx="3" fill="#899f9d" class="pop d14"/>
 <rect x="532.72" y="49" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
 <rect x="549.72" y="32" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
-<rect x="549.72" y="32" width="14.28" height="14.28" rx="3" fill="#14797A" class="pop d17"/>
+<rect x="549.72" y="32" width="14.28" height="14.28" rx="3" fill="#346164" class="pop d17"/>
 <rect x="549.72" y="49" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
-<rect x="549.72" y="49" width="14.28" height="14.28" rx="3" fill="#F9CF9F" class="pop d19"/>
+<rect x="549.72" y="49" width="14.28" height="14.28" rx="3" fill="#899f9d" class="pop d19"/>
 <rect x="566.72" y="32" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
-<rect x="566.72" y="32" width="14.28" height="14.28" rx="3" fill="#EE9346" class="pop d20"/>
+<rect x="566.72" y="32" width="14.28" height="14.28" rx="3" fill="#5e8080" class="pop d20"/>
 <rect x="566.72" y="49" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
 <rect x="583.72" y="32" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
-<rect x="583.72" y="32" width="14.28" height="14.28" rx="3" fill="#14797A" class="pop d23"/>
+<rect x="583.72" y="32" width="14.28" height="14.28" rx="3" fill="#346164" class="pop d23"/>
 <rect x="583.72" y="49" width="14.28" height="14.28" rx="3" fill="#EBE7DF"/>
-<rect x="583.72" y="49" width="14.28" height="14.28" rx="3" fill="#EE9346" class="pop d26"/>
+<rect x="583.72" y="49" width="14.28" height="14.28" rx="3" fill="#5e8080" class="pop d26"/>
 <text x="32" y="102" font-size="19" fill="#5B6866">Agents turn cloud requirements into</text>
 <text x="32" y="131" font-size="19" fill="#5B6866">architectures, refined for cost and security. Won</text>
 <text x="32" y="160" font-size="19" fill="#5B6866">Most Technical App at SDx.</text>

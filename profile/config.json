@@ -32,17 +32,20 @@
     { "name": "AWS", "icon": "aws" }
   ],
   "projectsHeading": "Applied ML and ML engineering",
+  "projectLayout": "grouped",
   "projects": [
     {
       "name": "MimeAI",
+      "domain": "LLM Agents",
       "url": "https://github.com/valid22/InterfaceAI-Mime",
       "description": "Vision agent that learns an app task once, then replays it with no LLM calls and human approval on risky steps.",
       "language": "Python",
-      "focus": "LLM Agents",
+      "focus": "Computer-Use Agents",
       "tags": ["vision agent", "replay", "human in the loop"]
     },
     {
       "name": "AI-IaaS",
+      "domain": "LLM Agents",
       "url": "https://github.com/valid22/SDx-v0",
       "description": "Agents turn cloud requirements into architectures, refined for cost and security. Won Most Technical App at SDx.",
       "language": "Python",
@@ -51,6 +54,7 @@
     },
     {
       "name": "Twitch Recommender",
+      "domain": "Ranking & Recommenders",
       "url": "https://gamma.app/docs/r1ccblzos3iiiv7",
       "description": "Predicts the next live channel a viewer joins. 0.87 HitRate@10 offline on channels new to the viewer.",
       "language": "Python",
@@ -59,6 +63,7 @@
     },
     {
       "name": "RiboSense",
+      "domain": "Deep Learning & Edge ML",
       "url": "https://github.com/APalaniaLab/RiboSense",
       "description": "Detects riboswitches in genomic sequences with a BiLSTM trained from scratch.",
       "language": "Python",
@@ -67,6 +72,7 @@
     },
     {
       "name": "Edge Face Recognition",
+      "domain": "Deep Learning & Edge ML",
       "description": "Hackathon build on an Arduino UNO Q that detects and recognizes faces on the device, using only its CPU.",
       "language": "Python",
       "focus": "Edge ML",
@@ -74,6 +80,7 @@
     },
     {
       "name": "Synapse",
+      "domain": "Multimodal AI",
       "url": "https://devpost.com/software/synapse-v58wox",
       "description": "Turns voice and hand gestures into interactive graphs and 3D scenes through LLM tool calls.",
       "language": "TypeScript",
@@ -82,6 +89,7 @@
     },
     {
       "name": "VisionCart",
+      "domain": "Multimodal AI",
       "url": "https://www.linkedin.com/posts/dote10110_futureinterfaces-hci-generativeai-activity-7431958746538409984-q24L",
       "description": "Smart glasses demo for remote shopping over live video and voice. Third place at Future Interfaces.",
       "focus": "Multimodal AI",
@@ -89,6 +97,7 @@
     },
     {
       "name": "Goodreads Recommender",
+      "domain": "Ranking & Recommenders",
       "description": "Personal project that ranks a reader's next book by blending BPR, ALS and item transitions.",
       "language": "Python",
       "focus": "Ranking",
