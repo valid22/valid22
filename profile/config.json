@@ -34,36 +34,51 @@
   "projectsHeading": "Applied ML and ML engineering",
   "projects": [
     {
-      "name": "Mime AI",
+      "name": "MimeAI",
       "url": "https://github.com/valid22/InterfaceAI-Mime",
-      "description": "Vision agent that learns workflows by exploring app screens, then replays them without any model calls.",
+      "description": "Vision agent that learns an app task once, then replays it with no LLM calls and human approval on risky steps.",
       "language": "Python",
-      "focus": "LLM",
-      "tags": ["agents", "vision", "human in the loop"]
+      "focus": "LLM Agents",
+      "tags": ["vision agent", "replay", "human in the loop"]
+    },
+    {
+      "name": "AI-IaaS",
+      "url": "https://github.com/valid22/SDx-v0",
+      "description": "Agents turn cloud requirements into architectures, refined for cost and security. Won Most Technical App at SDx.",
+      "language": "Python",
+      "focus": "Multi-Agent LLM",
+      "tags": ["orchestration", "cloud", "Pydantic"]
+    },
+    {
+      "name": "Twitch Recommender",
+      "url": "https://gamma.app/docs/r1ccblzos3iiiv7",
+      "description": "Predicts the next live channel a viewer joins. 0.87 HitRate@10 offline on channels new to the viewer.",
+      "language": "Python",
+      "focus": "Ranking",
+      "tags": ["recommenders", "temporal validation"]
     },
     {
       "name": "RiboSense",
       "url": "https://github.com/APalaniaLab/RiboSense",
-      "description": "Deep learning pipeline that detects riboswitches in genomic sequences and sorts them into 31 classes.",
+      "description": "Detects riboswitches in genomic sequences with a BiLSTM trained from scratch.",
       "language": "Python",
       "focus": "Deep Learning",
-      "tags": ["TensorFlow", "LSTM", "genomics"]
+      "tags": ["TensorFlow", "BiLSTM", "genomics"]
     },
     {
-      "name": "Cache-Aware Routing",
-      "url": "https://github.com/valid22/cache-routing",
-      "description": "Sends repeated prompts back to the same inference worker, so its cache is reused instead of recomputed.",
-      "language": "Python",
-      "focus": "ML Systems",
-      "tags": ["LLM serving", "distributed", "Docker"]
+      "name": "Synapse",
+      "url": "https://devpost.com/software/synapse-v58wox",
+      "description": "Turns voice and hand gestures into interactive graphs and 3D scenes through LLM tool calls.",
+      "language": "TypeScript",
+      "focus": "Multimodal AI",
+      "tags": ["tool calling", "voice", "hand tracking"]
     },
     {
-      "name": "VALORANT Player Intel",
-      "url": "https://github.com/valid22/valo-player-intel",
-      "description": "Clusters player behaviour in pro and public matches, then models win probability from those patterns.",
-      "language": "Python",
-      "focus": "Machine Learning",
-      "tags": ["clustering", "scikit-learn", "prediction"]
+      "name": "VisionCart",
+      "url": "https://www.linkedin.com/posts/dote10110_futureinterfaces-hci-generativeai-activity-7431958746538409984-q24L",
+      "description": "Smart glasses demo for remote shopping over live video and voice. Third place at Future Interfaces.",
+      "focus": "Multimodal AI",
+      "tags": ["computer vision", "voice", "smart glasses"]
     }
   ],
   "links": [

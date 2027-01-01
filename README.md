@@ -26,13 +26,18 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/valid22/InterfaceAI-Mime"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Mime AI: Vision agent that learns workflows by exploring app screens, then replays them without any model calls. Python, LLM. agents, vision, human in the loop."></picture></a>
-<a href="https://github.com/APalaniaLab/RiboSense"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="RiboSense: Deep learning pipeline that detects riboswitches in genomic sequences and sorts them into 31 classes. Python, Deep Learning. TensorFlow, LSTM, genomics."></picture></a>
+<a href="https://github.com/valid22/InterfaceAI-Mime"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="MimeAI: Vision agent that learns an app task once, then replays it with no LLM calls and human approval on risky steps. Python, LLM Agents. vision agent, replay, human in the loop."></picture></a>
+<a href="https://github.com/valid22/SDx-v0"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="AI-IaaS: Agents turn cloud requirements into architectures, refined for cost and security. Won Most Technical App at SDx. Python, Multi-Agent LLM. orchestration, cloud, Pydantic."></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/valid22/cache-routing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Cache-Aware Routing: Sends repeated prompts back to the same inference worker, so its cache is reused instead of recomputed. Python, ML Systems. LLM serving, distributed, Docker."></picture></a>
-<a href="https://github.com/valid22/valo-player-intel"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="VALORANT Player Intel: Clusters player behaviour in pro and public matches, then models win probability from those patterns. Python, Machine Learning. clustering, scikit-learn, prediction."></picture></a>
+<a href="https://gamma.app/docs/r1ccblzos3iiiv7"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Twitch Recommender: Predicts the next live channel a viewer joins. 0.87 HitRate@10 offline on channels new to the viewer. Python, Ranking. recommenders, temporal validation."></picture></a>
+<a href="https://github.com/APalaniaLab/RiboSense"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="RiboSense: Detects riboswitches in genomic sequences with a BiLSTM trained from scratch. Python, Deep Learning. TensorFlow, BiLSTM, genomics."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://devpost.com/software/synapse-v58wox"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="Synapse: Turns voice and hand gestures into interactive graphs and 3D scenes through LLM tool calls. TypeScript, Multimodal AI. tool calling, voice, hand tracking."></picture></a>
+<a href="https://www.linkedin.com/posts/dote10110_futureinterfaces-hci-generativeai-activity-7431958746538409984-q24L"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg"><img src="profile/cards/project-6-light.svg" width="49%" alt="VisionCart: Smart glasses demo for remote shopping over live video and voice. Third place at Future Interfaces. Multimodal AI. computer vision, voice, smart glasses."></picture></a>
 </p>
 
 <p align="center">

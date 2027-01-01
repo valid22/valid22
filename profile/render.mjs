@@ -683,12 +683,13 @@ function project(theme, p, i) {
     x += w + 10;
   });
   // The language sits on the last line by itself, so long tags never push into it.
-  const dot = palette.grayscale ? sq[2] : LANGUAGE_COLORS[p.language] ?? sq[2];
-  card.add(card.square(pad, 238, 13, dot, { r: 3.5 }), card.text(pad + 22, 250, p.language, { size: 17, fill: c.muted }));
-  if (p.focus) {
-    const fx = pad + 22 + textWidth(p.language, 17) + 26;
-    card.add(card.square(fx, 238, 13, theme === 'light' ? sq[3] : sq[4], { r: 3.5 }), card.text(fx + 22, 250, p.focus, { size: 17, weight: 700 }));
-  }
+  let bx = pad;
+  const bottom = (label, color, weight, fill) => {
+    card.add(card.square(bx, 238, 13, color, { r: 3.5 }), card.text(bx + 22, 250, label, { size: 17, weight, fill }));
+    bx += 22 + textWidth(label, 17) + 26;
+  };
+  if (p.language) bottom(p.language, palette.grayscale ? sq[2] : LANGUAGE_COLORS[p.language] ?? sq[2], 400, c.muted);
+  if (p.focus) bottom(p.focus, theme === 'light' ? sq[3] : sq[4], 700, c.text);
   return card;
 }
 
