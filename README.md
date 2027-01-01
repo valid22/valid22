@@ -36,8 +36,13 @@
 </p>
 
 <p align="center">
-<a href="https://devpost.com/software/synapse-v58wox"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="Synapse: Turns voice and hand gestures into interactive graphs and 3D scenes through LLM tool calls. TypeScript, Multimodal AI. tool calling, voice, hand tracking."></picture></a>
-<a href="https://www.linkedin.com/posts/dote10110_futureinterfaces-hci-generativeai-activity-7431958746538409984-q24L"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg"><img src="profile/cards/project-6-light.svg" width="49%" alt="VisionCart: Smart glasses demo for remote shopping over live video and voice. Third place at Future Interfaces. Multimodal AI. computer vision, voice, smart glasses."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg"><img src="profile/cards/project-5-light.svg" width="49%" alt="Edge Face Recognition: Hackathon build on an Arduino UNO Q that detects and recognizes faces on the device, using only its CPU. Python, Edge ML. ONNX Runtime, edge inference, computer vision."></picture>
+<a href="https://devpost.com/software/synapse-v58wox"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg"><img src="profile/cards/project-6-light.svg" width="49%" alt="Synapse: Turns voice and hand gestures into interactive graphs and 3D scenes through LLM tool calls. TypeScript, Multimodal AI. tool calling, voice, hand tracking."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/posts/dote10110_futureinterfaces-hci-generativeai-activity-7431958746538409984-q24L"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-7-dark.svg"><img src="profile/cards/project-7-light.svg" width="49%" alt="VisionCart: Smart glasses demo for remote shopping over live video and voice. Third place at Future Interfaces. Multimodal AI. computer vision, voice, smart glasses."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-8-dark.svg"><img src="profile/cards/project-8-light.svg" width="49%" alt="Goodreads Recommender: Personal project that ranks a reader&#39;s next book by blending BPR, ALS and item transitions. Python, Ranking. BPR, ALS, recommenders."></picture>
 </p>
 
 <p align="center">

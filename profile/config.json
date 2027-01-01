@@ -66,6 +66,13 @@
       "tags": ["TensorFlow", "BiLSTM", "genomics"]
     },
     {
+      "name": "Edge Face Recognition",
+      "description": "Hackathon build on an Arduino UNO Q that detects and recognizes faces on the device, using only its CPU.",
+      "language": "Python",
+      "focus": "Edge ML",
+      "tags": ["ONNX Runtime", "edge inference", "computer vision"]
+    },
+    {
       "name": "Synapse",
       "url": "https://devpost.com/software/synapse-v58wox",
       "description": "Turns voice and hand gestures into interactive graphs and 3D scenes through LLM tool calls.",
@@ -79,6 +86,13 @@
       "description": "Smart glasses demo for remote shopping over live video and voice. Third place at Future Interfaces.",
       "focus": "Multimodal AI",
       "tags": ["computer vision", "voice", "smart glasses"]
+    },
+    {
+      "name": "Goodreads Recommender",
+      "description": "Personal project that ranks a reader's next book by blending BPR, ALS and item transitions.",
+      "language": "Python",
+      "focus": "Ranking",
+      "tags": ["BPR", "ALS", "recommenders"]
     }
   ],
   "links": [
