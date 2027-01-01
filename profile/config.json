@@ -1,0 +1,82 @@
+{
+  "username": "valid22",
+  "name": "DOTE",
+  "role": "ML engineer shipping model pipelines, fast inference and LLM apps",
+  "location": "San Diego, CA",
+  "photo": {
+    "file": "photo.webp",
+    "crop": { "left": 262, "top": 120, "size": 775 }
+  },
+  "about": [
+    { "message": "build Alibi.AI, a record and verify tool for API side effects", "date": "today" },
+    { "message": "learn reinforcement learning with a hide and seek project", "date": "this week" },
+    { "message": "ship torq.py to PyPI, strongly timed concurrency for Python", "date": "last month" },
+    { "message": "start with Timeline, a Club Penguin server emulator", "date": "2017" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "Transformers", "icon": "huggingface" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "XGBoost", "icon": "xgboost" },
+    { "name": "Optuna", "icon": "optuna" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Celery", "icon": "celery" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "AWS", "icon": "aws" }
+  ],
+  "projectsHeading": "Applied ML and ML engineering",
+  "projects": [
+    {
+      "name": "Mime AI",
+      "url": "https://github.com/valid22/InterfaceAI-Mime",
+      "description": "Vision agent that learns workflows by exploring app screens, then replays them without any model calls.",
+      "language": "Python",
+      "tags": ["LLM agents", "vision", "human in the loop"]
+    },
+    {
+      "name": "RiboSense",
+      "url": "https://github.com/APalaniaLab/RiboSense",
+      "description": "Deep learning pipeline that detects riboswitches in genomic sequences and sorts them into 31 classes.",
+      "language": "Vue",
+      "tags": ["TensorFlow", "LSTM", "genomics"]
+    },
+    {
+      "name": "Cache-Aware Routing",
+      "url": "https://github.com/valid22/cache-routing",
+      "description": "Sends repeated prompts back to the same inference worker, so its cache is reused instead of recomputed.",
+      "language": "Python",
+      "tags": ["LLM serving", "distributed", "Docker"]
+    },
+    {
+      "name": "VALORANT Player Intel",
+      "url": "https://github.com/valid22/valo-player-intel",
+      "description": "Clusters player behaviour in pro and public matches, then models win probability from those patterns.",
+      "language": "Python",
+      "tags": ["clustering", "scikit-learn", "prediction"]
+    }
+  ],
+  "links": [
+    { "label": "Website", "url": "https://itsdote.tech", "icon": "globe" },
+    { "label": "GitHub", "url": "https://github.com/valid22", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/dote10110/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:hi@itsdote.tech", "icon": "mail" }
+  ],
+  "excludeLanguages": [],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
