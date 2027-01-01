@@ -73,7 +73,7 @@
     { "label": "Email", "url": "mailto:hi@itsdote.tech", "icon": "mail" }
   ],
   "excludeLanguages": [],
-  "palette": "red",
+  "palette": "duotone",
   "palettes": {
     "red": {
       "light": {

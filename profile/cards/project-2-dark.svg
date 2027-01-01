@@ -10,38 +10,38 @@ text{font-family:"JBM",ui-monospace,Menlo,Consolas,monospace;font-variant-ligatu
 @keyframes flip{0%{opacity:0;transform:scaleX(0)}0.67%{opacity:1}2.92%{transform:scaleX(1.05)}4.17%,90%{opacity:1;transform:none}92.5%,to{opacity:0;transform:scaleX(0)}}
 .d11{animation-delay:0.22s}.d14{animation-delay:0.28s}.d17{animation-delay:0.34s}.d19{animation-delay:0.38s}.d20{animation-delay:0.4s}.d23{animation-delay:0.46s}.d25{animation-delay:0.5s}.d26{animation-delay:0.52s}.d33{animation-delay:0.66s}.d41{animation-delay:0.82s}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x="1" y="1" width="628" height="280" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<text x="32" y="58" font-size="25" fill="#FBF3EC" font-weight="700">RiboSense</text>
-<rect x="481.72" y="32" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="481.72" y="49" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="498.72" y="32" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="498.72" y="49" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="498.72" y="49" width="14.28" height="14.28" rx="3" fill="#5A0D12" class="pop d11"/>
-<rect x="515.72" y="32" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="515.72" y="32" width="14.28" height="14.28" rx="3" fill="#5A0D12" class="pop d11"/>
-<rect x="515.72" y="49" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="532.72" y="32" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="532.72" y="32" width="14.28" height="14.28" rx="3" fill="#5A0D12" class="pop d14"/>
-<rect x="532.72" y="49" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="549.72" y="32" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="549.72" y="32" width="14.28" height="14.28" rx="3" fill="#E1141A" class="pop d17"/>
-<rect x="549.72" y="49" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="549.72" y="49" width="14.28" height="14.28" rx="3" fill="#5A0D12" class="pop d19"/>
-<rect x="566.72" y="32" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="566.72" y="32" width="14.28" height="14.28" rx="3" fill="#9A1218" class="pop d20"/>
-<rect x="566.72" y="49" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="583.72" y="32" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="583.72" y="32" width="14.28" height="14.28" rx="3" fill="#E1141A" class="pop d23"/>
-<rect x="583.72" y="49" width="14.28" height="14.28" rx="3" fill="#24100F"/>
-<rect x="583.72" y="49" width="14.28" height="14.28" rx="3" fill="#9A1218" class="pop d26"/>
-<text x="32" y="102" font-size="19" fill="#A98F8B">Deep learning pipeline that detects riboswitches</text>
-<text x="32" y="131" font-size="19" fill="#A98F8B">in genomic sequences and sorts them into 31</text>
-<text x="32" y="160" font-size="19" fill="#A98F8B">classes.</text>
-<g class="pop d25"><rect x="32" y="186" width="124" height="32" rx="6" fill="#24100F"/><text x="43" y="208" font-size="17" fill="#FBF3EC">TensorFlow</text></g>
-<g class="pop d33"><rect x="166" y="186" width="62.8" height="32" rx="6" fill="#24100F"/><text x="177" y="208" font-size="17" fill="#FBF3EC">LSTM</text></g>
-<g class="pop d41"><rect x="238.8" y="186" width="103.6" height="32" rx="6" fill="#24100F"/><text x="249.8" y="208" font-size="17" fill="#FBF3EC">genomics</text></g>
+<rect x="1" y="1" width="628" height="280" rx="14" fill="#0A1213" stroke="#1B2B2D" stroke-width="2"/>
+<text x="32" y="58" font-size="25" fill="#F7F3EC" font-weight="700">RiboSense</text>
+<rect x="481.72" y="32" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="481.72" y="49" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="498.72" y="32" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="498.72" y="49" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="498.72" y="49" width="14.28" height="14.28" rx="3" fill="#0F4649" class="pop d11"/>
+<rect x="515.72" y="32" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="515.72" y="32" width="14.28" height="14.28" rx="3" fill="#0F4649" class="pop d11"/>
+<rect x="515.72" y="49" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="532.72" y="32" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="532.72" y="32" width="14.28" height="14.28" rx="3" fill="#0F4649" class="pop d14"/>
+<rect x="532.72" y="49" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="549.72" y="32" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="549.72" y="32" width="14.28" height="14.28" rx="3" fill="#F08A3C" class="pop d17"/>
+<rect x="549.72" y="49" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="549.72" y="49" width="14.28" height="14.28" rx="3" fill="#0F4649" class="pop d19"/>
+<rect x="566.72" y="32" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="566.72" y="32" width="14.28" height="14.28" rx="3" fill="#178082" class="pop d20"/>
+<rect x="566.72" y="49" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="583.72" y="32" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="583.72" y="32" width="14.28" height="14.28" rx="3" fill="#F08A3C" class="pop d23"/>
+<rect x="583.72" y="49" width="14.28" height="14.28" rx="3" fill="#122022"/>
+<rect x="583.72" y="49" width="14.28" height="14.28" rx="3" fill="#178082" class="pop d26"/>
+<text x="32" y="102" font-size="19" fill="#93A3A3">Deep learning pipeline that detects riboswitches</text>
+<text x="32" y="131" font-size="19" fill="#93A3A3">in genomic sequences and sorts them into 31</text>
+<text x="32" y="160" font-size="19" fill="#93A3A3">classes.</text>
+<g class="pop d25"><rect x="32" y="186" width="124" height="32" rx="6" fill="#122022"/><text x="43" y="208" font-size="17" fill="#F7F3EC">TensorFlow</text></g>
+<g class="pop d33"><rect x="166" y="186" width="62.8" height="32" rx="6" fill="#122022"/><text x="177" y="208" font-size="17" fill="#F7F3EC">LSTM</text></g>
+<g class="pop d41"><rect x="238.8" y="186" width="103.6" height="32" rx="6" fill="#122022"/><text x="249.8" y="208" font-size="17" fill="#F7F3EC">genomics</text></g>
 <rect x="32" y="238" width="13" height="13" rx="3.5" fill="#3572A5"/>
-<text x="54" y="250" font-size="17" fill="#A98F8B">Python</text>
-<rect x="141.2" y="238" width="13" height="13" rx="3.5" fill="#FF5A5E"/>
-<text x="163.2" y="250" font-size="17" fill="#FBF3EC" font-weight="700">Deep Learning</text>
+<text x="54" y="250" font-size="17" fill="#93A3A3">Python</text>
+<rect x="141.2" y="238" width="13" height="13" rx="3.5" fill="#FFC688"/>
+<text x="163.2" y="250" font-size="17" fill="#F7F3EC" font-weight="700">Deep Learning</text>
 </svg>
