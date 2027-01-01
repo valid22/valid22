@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 1,336 Commits, 230 PRs, 2 Issues, 5 Stars, 32 Repos."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 1,337 Commits, 231 PRs, 2 Issues, 5 Stars, 32 Repos."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: HTML 59%, JavaScript 11%, Jupyter Notebook 11%, Python 9%, Other 10%."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,263 contributions in the last year. Current streak: 2 days (Dec 31 - Jan 1). Longest streak: 14 days (Jun 8 - Jun 21)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,265 contributions in the last year. Current streak: 2 days (Dec 31 - Jan 1). Longest streak: 14 days (Jun 8 - Jun 21)."></picture>
 </p>
 
 <p align="center">
