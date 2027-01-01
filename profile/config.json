@@ -1,0 +1,160 @@
+{
+  "username": "valid22",
+  "name": "DOTE",
+  "role": "ML engineer shipping model pipelines, fast inference and LLM apps",
+  "location": "San Diego, CA",
+  "photo": {
+    "file": "photo.webp",
+    "crop": { "left": 120, "top": 0, "size": 1060 }
+  },
+  "about": [
+    { "message": "build Alibi.AI, a record and verify tool for API side effects", "date": "today" },
+    { "message": "learn reinforcement learning with a hide and seek project", "date": "this week" },
+    { "message": "ship torq.py to PyPI, strongly timed concurrency for Python", "date": "last month" },
+    { "message": "start with Timeline, a Club Penguin server emulator", "date": "2017" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "Transformers", "icon": "huggingface" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "XGBoost", "icon": "xgboost" },
+    { "name": "Optuna", "icon": "optuna" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Celery", "icon": "celery" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "AWS", "icon": "aws" }
+  ],
+  "projectsHeading": "Applied ML and ML engineering",
+  "projects": [
+    {
+      "name": "Mime AI",
+      "url": "https://github.com/valid22/InterfaceAI-Mime",
+      "description": "Vision agent that learns workflows by exploring app screens, then replays them without any model calls.",
+      "language": "Python",
+      "focus": "LLM",
+      "tags": ["agents", "vision", "human in the loop"]
+    },
+    {
+      "name": "RiboSense",
+      "url": "https://github.com/APalaniaLab/RiboSense",
+      "description": "Deep learning pipeline that detects riboswitches in genomic sequences and sorts them into 31 classes.",
+      "language": "Python",
+      "focus": "Deep Learning",
+      "tags": ["TensorFlow", "LSTM", "genomics"]
+    },
+    {
+      "name": "Cache-Aware Routing",
+      "url": "https://github.com/valid22/cache-routing",
+      "description": "Sends repeated prompts back to the same inference worker, so its cache is reused instead of recomputed.",
+      "language": "Python",
+      "focus": "ML Systems",
+      "tags": ["LLM serving", "distributed", "Docker"]
+    },
+    {
+      "name": "VALORANT Player Intel",
+      "url": "https://github.com/valid22/valo-player-intel",
+      "description": "Clusters player behaviour in pro and public matches, then models win probability from those patterns.",
+      "language": "Python",
+      "focus": "Machine Learning",
+      "tags": ["clustering", "scikit-learn", "prediction"]
+    }
+  ],
+  "links": [
+    { "label": "Website", "url": "https://itsdote.tech", "icon": "globe" },
+    { "label": "GitHub", "url": "https://github.com/valid22", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/dote10110/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:hi@itsdote.tech", "icon": "mail" }
+  ],
+  "excludeLanguages": [],
+  "palette": "duotone",
+  "palettes": {
+    "red": {
+      "light": {
+        "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+        "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      },
+      "dark": {
+        "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+        "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      }
+    },
+    "blue": {
+      "light": {
+        "card": "#F0F5FC", "border": "#CCDAEC", "text": "#0B131E", "muted": "#5A687E",
+        "squares": ["#DFE8F3", "#B5D0F7", "#72A6F0", "#1463E1", "#0A3A9A"]
+      },
+      "dark": {
+        "card": "#0A0E14", "border": "#1A2330", "text": "#EEF4FC", "muted": "#8B99AB",
+        "squares": ["#101A27", "#0D2F5A", "#124C9A", "#1F6FEB", "#6CABFF"]
+      }
+    },
+    "duotone": {
+      "light": {
+        "card": "#FAF6F0", "border": "#E6DBCC", "text": "#0C1B1D", "muted": "#5B6866",
+        "squares": ["#EBE7DF", "#F9CF9F", "#EE9346", "#14797A", "#0A4247"]
+      },
+      "dark": {
+        "card": "#0A1213", "border": "#1B2B2D", "text": "#F7F3EC", "muted": "#93A3A3",
+        "squares": ["#122022", "#0F4649", "#178082", "#F08A3C", "#FFC688"]
+      }
+    },
+    "teal": {
+      "light": {
+        "card": "#F0F8F6", "border": "#C9E0DB", "text": "#08191A", "muted": "#536A69",
+        "squares": ["#DEECE9", "#A9DDD5", "#4DB6AC", "#0B7A75", "#084B4C"]
+      },
+      "dark": {
+        "card": "#081211", "border": "#17292A", "text": "#EDF8F6", "muted": "#87A09D",
+        "squares": ["#0F2021", "#0E4544", "#127572", "#1FB5AB", "#7CEADD"]
+      }
+    },
+    "amber": {
+      "light": {
+        "card": "#FDF7EC", "border": "#EBDCC0", "text": "#1F1405", "muted": "#74644A",
+        "squares": ["#F2E8D6", "#FBD38D", "#EE9E2E", "#B45309", "#6F2F06"]
+      },
+      "dark": {
+        "card": "#130E07", "border": "#2C2214", "text": "#FCF5E8", "muted": "#A89A83",
+        "squares": ["#221A0E", "#593407", "#99590A", "#F09A1A", "#FFD07A"]
+      }
+    },
+    "violet": {
+      "light": {
+        "card": "#F7F4FD", "border": "#DDD3F0", "text": "#150D24", "muted": "#665C7C",
+        "squares": ["#EAE4F5", "#D0BDF7", "#A17FEC", "#6D3BD1", "#3D1A85"]
+      },
+      "dark": {
+        "card": "#0E0A16", "border": "#241B36", "text": "#F5F1FD", "muted": "#9C91B0",
+        "squares": ["#1A1328", "#3B2170", "#5E35B1", "#8F5CF0", "#C4A5FF"]
+      }
+    },
+    "green": {
+      "light": {
+        "card": "#F3F8F1", "border": "#D2E0CC", "text": "#0C1A0E", "muted": "#586B59",
+        "squares": ["#E3EDDF", "#B4DDAC", "#62B36A", "#1F7A3A", "#0E4521"]
+      },
+      "dark": {
+        "card": "#0A110B", "border": "#1A291C", "text": "#F0F8EE", "muted": "#8FA491",
+        "squares": ["#122015", "#14472A", "#1C7540", "#35B45F", "#90EFA5"]
+      }
+    },
+    "mono": {
+      "grayscale": true,
+      "light": {
+        "card": "#FAFAFA", "border": "#DDDDDD", "text": "#0A0A0A", "muted": "#636363",
+        "squares": ["#EBEBEB", "#C6C6C6", "#8F8F8F", "#4A4A4A", "#1C1C1C"]
+      },
+      "dark": {
+        "card": "#0C0C0C", "border": "#282828", "text": "#FAFAFA", "muted": "#9A9A9A",
+        "squares": ["#1C1C1C", "#3A3A3A", "#6A6A6A", "#ABABAB", "#EDEDED"]
+      }
+    }
+  }
+}
