@@ -95,6 +95,56 @@
         "squares": ["#101A27", "#0D2F5A", "#124C9A", "#1F6FEB", "#6CABFF"]
       }
     },
+    "duotone": {
+      "light": {
+        "card": "#FAF6F0", "border": "#E6DBCC", "text": "#0C1B1D", "muted": "#5B6866",
+        "squares": ["#EBE7DF", "#F9CF9F", "#EE9346", "#14797A", "#0A4247"]
+      },
+      "dark": {
+        "card": "#0A1213", "border": "#1B2B2D", "text": "#F7F3EC", "muted": "#93A3A3",
+        "squares": ["#122022", "#0F4649", "#178082", "#F08A3C", "#FFC688"]
+      }
+    },
+    "teal": {
+      "light": {
+        "card": "#F0F8F6", "border": "#C9E0DB", "text": "#08191A", "muted": "#536A69",
+        "squares": ["#DEECE9", "#A9DDD5", "#4DB6AC", "#0B7A75", "#084B4C"]
+      },
+      "dark": {
+        "card": "#081211", "border": "#17292A", "text": "#EDF8F6", "muted": "#87A09D",
+        "squares": ["#0F2021", "#0E4544", "#127572", "#1FB5AB", "#7CEADD"]
+      }
+    },
+    "amber": {
+      "light": {
+        "card": "#FDF7EC", "border": "#EBDCC0", "text": "#1F1405", "muted": "#74644A",
+        "squares": ["#F2E8D6", "#FBD38D", "#EE9E2E", "#B45309", "#6F2F06"]
+      },
+      "dark": {
+        "card": "#130E07", "border": "#2C2214", "text": "#FCF5E8", "muted": "#A89A83",
+        "squares": ["#221A0E", "#593407", "#99590A", "#F09A1A", "#FFD07A"]
+      }
+    },
+    "violet": {
+      "light": {
+        "card": "#F7F4FD", "border": "#DDD3F0", "text": "#150D24", "muted": "#665C7C",
+        "squares": ["#EAE4F5", "#D0BDF7", "#A17FEC", "#6D3BD1", "#3D1A85"]
+      },
+      "dark": {
+        "card": "#0E0A16", "border": "#241B36", "text": "#F5F1FD", "muted": "#9C91B0",
+        "squares": ["#1A1328", "#3B2170", "#5E35B1", "#8F5CF0", "#C4A5FF"]
+      }
+    },
+    "green": {
+      "light": {
+        "card": "#F3F8F1", "border": "#D2E0CC", "text": "#0C1A0E", "muted": "#586B59",
+        "squares": ["#E3EDDF", "#B4DDAC", "#62B36A", "#1F7A3A", "#0E4521"]
+      },
+      "dark": {
+        "card": "#0A110B", "border": "#1A291C", "text": "#F0F8EE", "muted": "#8FA491",
+        "squares": ["#122015", "#14472A", "#1C7540", "#35B45F", "#90EFA5"]
+      }
+    },
     "mono": {
       "grayscale": true,
       "light": {
