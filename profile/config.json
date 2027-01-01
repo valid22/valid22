@@ -5,7 +5,7 @@
   "location": "San Diego, CA",
   "photo": {
     "file": "photo.webp",
-    "crop": { "left": 262, "top": 120, "size": 775 }
+    "crop": { "left": 120, "top": 0, "size": 1060 }
   },
   "about": [
     { "message": "build Alibi.AI, a record and verify tool for API side effects", "date": "today" },
@@ -38,13 +38,15 @@
       "url": "https://github.com/valid22/InterfaceAI-Mime",
       "description": "Vision agent that learns workflows by exploring app screens, then replays them without any model calls.",
       "language": "Python",
-      "tags": ["LLM agents", "vision", "human in the loop"]
+      "focus": "LLM",
+      "tags": ["agents", "vision", "human in the loop"]
     },
     {
       "name": "RiboSense",
       "url": "https://github.com/APalaniaLab/RiboSense",
       "description": "Deep learning pipeline that detects riboswitches in genomic sequences and sorts them into 31 classes.",
-      "language": "Vue",
+      "language": "Python",
+      "focus": "Deep Learning",
       "tags": ["TensorFlow", "LSTM", "genomics"]
     },
     {
@@ -52,6 +54,7 @@
       "url": "https://github.com/valid22/cache-routing",
       "description": "Sends repeated prompts back to the same inference worker, so its cache is reused instead of recomputed.",
       "language": "Python",
+      "focus": "ML Systems",
       "tags": ["LLM serving", "distributed", "Docker"]
     },
     {
@@ -59,6 +62,7 @@
       "url": "https://github.com/valid22/valo-player-intel",
       "description": "Clusters player behaviour in pro and public matches, then models win probability from those patterns.",
       "language": "Python",
+      "focus": "Machine Learning",
       "tags": ["clustering", "scikit-learn", "prediction"]
     }
   ],
@@ -69,14 +73,38 @@
     { "label": "Email", "url": "mailto:hi@itsdote.tech", "icon": "mail" }
   ],
   "excludeLanguages": [],
-  "colors": {
-    "light": {
-      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+  "palette": "red",
+  "palettes": {
+    "red": {
+      "light": {
+        "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+        "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      },
+      "dark": {
+        "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+        "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      }
     },
-    "dark": {
-      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    "blue": {
+      "light": {
+        "card": "#F0F5FC", "border": "#CCDAEC", "text": "#0B131E", "muted": "#5A687E",
+        "squares": ["#DFE8F3", "#B5D0F7", "#72A6F0", "#1463E1", "#0A3A9A"]
+      },
+      "dark": {
+        "card": "#0A0E14", "border": "#1A2330", "text": "#EEF4FC", "muted": "#8B99AB",
+        "squares": ["#101A27", "#0D2F5A", "#124C9A", "#1F6FEB", "#6CABFF"]
+      }
+    },
+    "mono": {
+      "grayscale": true,
+      "light": {
+        "card": "#FAFAFA", "border": "#DDDDDD", "text": "#0A0A0A", "muted": "#636363",
+        "squares": ["#EBEBEB", "#C6C6C6", "#8F8F8F", "#4A4A4A", "#1C1C1C"]
+      },
+      "dark": {
+        "card": "#0C0C0C", "border": "#282828", "text": "#FAFAFA", "muted": "#9A9A9A",
+        "squares": ["#1C1C1C", "#3A3A3A", "#6A6A6A", "#ABABAB", "#EDEDED"]
+      }
     }
   }
 }

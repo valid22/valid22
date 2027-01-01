@@ -26,13 +26,13 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/valid22/InterfaceAI-Mime"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Mime AI: Vision agent that learns workflows by exploring app screens, then replays them without any model calls. Python. LLM agents, vision, human in the loop."></picture></a>
-<a href="https://github.com/APalaniaLab/RiboSense"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="RiboSense: Deep learning pipeline that detects riboswitches in genomic sequences and sorts them into 31 classes. Vue. TensorFlow, LSTM, genomics."></picture></a>
+<a href="https://github.com/valid22/InterfaceAI-Mime"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Mime AI: Vision agent that learns workflows by exploring app screens, then replays them without any model calls. Python, LLM. agents, vision, human in the loop."></picture></a>
+<a href="https://github.com/APalaniaLab/RiboSense"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="RiboSense: Deep learning pipeline that detects riboswitches in genomic sequences and sorts them into 31 classes. Python, Deep Learning. TensorFlow, LSTM, genomics."></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/valid22/cache-routing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Cache-Aware Routing: Sends repeated prompts back to the same inference worker, so its cache is reused instead of recomputed. Python. LLM serving, distributed, Docker."></picture></a>
-<a href="https://github.com/valid22/valo-player-intel"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="VALORANT Player Intel: Clusters player behaviour in pro and public matches, then models win probability from those patterns. Python. clustering, scikit-learn, prediction."></picture></a>
+<a href="https://github.com/valid22/cache-routing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Cache-Aware Routing: Sends repeated prompts back to the same inference worker, so its cache is reused instead of recomputed. Python, ML Systems. LLM serving, distributed, Docker."></picture></a>
+<a href="https://github.com/valid22/valo-player-intel"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="VALORANT Player Intel: Clusters player behaviour in pro and public matches, then models win probability from those patterns. Python, Machine Learning. clustering, scikit-learn, prediction."></picture></a>
 </p>
 
 <p align="center">

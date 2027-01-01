@@ -8,6 +8,10 @@ import subsetFont from 'subset-font';
 
 const here = (path) => new URL(path, import.meta.url);
 const config = JSON.parse(await readFile(here('config.json'), 'utf8'));
+// PALETTE=blue npm run render tries a palette without editing the config.
+const paletteName = process.env.PALETTE || config.palette;
+const palette = config.palettes[paletteName];
+if (!palette) throw new Error(`Unknown palette "${paletteName}". Choose one of: ${Object.keys(config.palettes).join(', ')}`);
 const fonts = {
   400: await readFile(here('fonts/JetBrainsMono-Regular.ttf')),
   700: await readFile(here('fonts/JetBrainsMono-Bold.ttf')),
@@ -68,6 +72,12 @@ function wrap(text, width, size, maxLines) {
 const squarePath = (x, y, s, r) =>
   `M${num(x + r)} ${num(y)}h${num(s - 2 * r)}a${r} ${r} 0 0 1 ${r} ${r}v${num(s - 2 * r)}a${r} ${r} 0 0 1-${r} ${r}h-${num(s - 2 * r)}a${r} ${r} 0 0 1-${r}-${r}v-${num(s - 2 * r)}a${r} ${r} 0 0 1 ${r}-${r}z`;
 
+/** White or near-black, whichever reads better on the given colour. */
+function inkOn(hex) {
+  const [red, green, blue] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  return 0.299 * red + 0.587 * green + 0.114 * blue > 150 ? '#0A0A0A' : '#FFFFFF';
+}
+
 const dayMs = 86400000;
 const parseDay = (iso) => Date.parse(`${iso}T00:00:00Z`);
 const showDate = (iso, parts) => new Date(parseDay(iso)).toLocaleDateString('en-US', { ...parts, timeZone: 'UTC' });
@@ -83,7 +93,7 @@ const showMonth = (iso) => showDate(iso, { month: 'short', year: 'numeric' });
 class Card {
   constructor(file, width, height, theme, { loop = 12, label }) {
     Object.assign(this, { file, width, height, theme, loop, label });
-    this.c = { ...config.colors[theme] };
+    this.c = { ...palette[theme] };
     this.sq = this.c.squares;
     this.body = [];
     this.defs = [];
@@ -542,6 +552,8 @@ function languages(theme, data) {
   if (data.sample) card.sampleLabel();
   const shares = languageShares(data.languages);
   const shades = theme === 'light' ? [sq[4], sq[3], sq[2], sq[1], mix(sq[0], c.muted, 0.25)] : [sq[4], sq[3], sq[2], sq[1], mix(sq[0], c.muted, 0.3)];
+  // In grayscale the fifth shade would blend into the fourth, so it gets an outline instead.
+  const extra = (i) => (palette.grayscale && i === 4 ? `stroke="${c.muted}" stroke-width="1.5"` : '');
   const pitch = 28.5;
   const cell = 24;
   const top = 80;
@@ -550,12 +562,12 @@ function languages(theme, data) {
   let n = 0;
   shares.forEach((share, i) => {
     const start = 0.1 + n * 0.028;
-    for (const _ of range(share.squares)) card.add(card.square(...at(n), cell, shades[i], { r: 4, delay: 0.1 + n++ * 0.028 }));
+    for (const _ of range(share.squares)) card.add(card.square(...at(n), cell, shades[i], { r: 4, delay: 0.1 + n++ * 0.028, extra: extra(i) }));
     const x = PAD + 10 * pitch + 28;
     const y = top + 24 + i * 56;
     const name = fit(share.name, HALF - PAD - x - 32 - 58, 20, 15);
     card.add(
-      card.square(x, y - 15, 18, shades[i], { r: 4, delay: start }),
+      card.square(x, y - 15, 18, shades[i], { r: 4, delay: start, extra: extra(i) }),
       card.text(x + 30, y, name.text, { size: name.size }),
       card.text(HALF - PAD, y, share.squares ? `${share.squares}%` : '<1%', { size: 20, weight: 700, anchor: 'end' }),
     );
@@ -593,12 +605,15 @@ function streak(theme, data) {
     if (d.level) card.add(card.square(...at(i), cell, sq[d.level], { r: 3, delay: 0.1 + (Math.floor((i + offset) / 7) / weeks) * 1.8 + ((i + offset) % 7) * 0.04 }));
   });
 
+  // In grayscale the streak is hollow, because a ring around a white or black square would not show.
+  const streakFill = palette.grayscale ? c.card : theme === 'light' ? sq[3] : sq[4];
+
   // Longest streak: each day gets a ring, in order, in two seconds at most.
   if (longest.days) {
     const beat = Math.min(0.12, 2 / longest.days);
     for (const k of range(longest.days)) {
       const [x, y] = at(longest.from + k);
-      card.add(card.square(x - 0.5, y - 0.5, cell + 1, theme === 'light' ? sq[3] : sq[4], { r: 3.5, delay: 2.6 + k * beat, extra: `stroke="${c.text}" stroke-width="2"` }));
+      card.add(card.square(x - 0.5, y - 0.5, cell + 1, streakFill, { r: 3.5, delay: 2.6 + k * beat, extra: `stroke="${c.text}" stroke-width="2"` }));
     }
   }
 
@@ -607,7 +622,7 @@ function streak(theme, data) {
   range(5).forEach((l) => card.add(card.square(PAD + 52 + l * pitch, keyY, cell, sq[l], { r: 3 })));
   card.add(card.text(PAD + 52 + 5 * pitch + 7, keyY + 13, 'More', { size: 17, fill: c.muted }));
   card.add(
-    card.square(PAD + 250, keyY, cell, theme === 'light' ? sq[3] : sq[4], { r: 3, extra: `stroke="${c.text}" stroke-width="2"` }),
+    card.square(PAD + 250, keyY, cell, streakFill, { r: 3, extra: `stroke="${c.text}" stroke-width="2"` }),
     card.text(PAD + 274, keyY + 13, 'Longest streak', { size: 17, fill: c.muted }),
   );
 
@@ -668,7 +683,12 @@ function project(theme, p, i) {
     x += w + 10;
   });
   // The language sits on the last line by itself, so long tags never push into it.
-  card.add(card.square(pad, 238, 13, LANGUAGE_COLORS[p.language] ?? sq[3], { r: 3.5 }), card.text(pad + 22, 250, p.language, { size: 17, fill: c.muted }));
+  const dot = palette.grayscale ? sq[2] : LANGUAGE_COLORS[p.language] ?? sq[2];
+  card.add(card.square(pad, 238, 13, dot, { r: 3.5 }), card.text(pad + 22, 250, p.language, { size: 17, fill: c.muted }));
+  if (p.focus) {
+    const fx = pad + 22 + textWidth(p.language, 17) + 26;
+    card.add(card.square(fx, 238, 13, theme === 'light' ? sq[3] : sq[4], { r: 3.5 }), card.text(fx + 22, 250, p.focus, { size: 17, weight: 700 }));
+  }
   return card;
 }
 
@@ -677,7 +697,7 @@ function link(theme, l, i) {
   const { sq, c } = card;
   const label = fit(l.label, LINK - 110, 22, 17);
   card.add(
-    `<g ${card.anim('pop', 0.1 + i * 0.15)}><rect x="22" y="20" width="52" height="52" rx="9" fill="${sq[3]}"/>${icon(l.icon, 34, 32, 28, '#FFFFFF')}</g>`,
+    `<g ${card.anim('pop', 0.1 + i * 0.15)}><rect x="22" y="20" width="52" height="52" rx="9" fill="${sq[3]}"/>${icon(l.icon, 34, 32, 28, inkOn(sq[3]))}</g>`,
     card.text(92, 43, label.text, { size: label.size, weight: 700 }),
   );
   range(10).forEach((k) => card.add(card.square(92 + k * 17, 56, 13, sq[0], { r: 3 }), card.square(92 + k * 17, 56, 13, sq[1 + Math.floor(k / 2.6)], { r: 3, delay: 0.3 + i * 0.15 + k * 0.08 })));
@@ -705,7 +725,7 @@ function footer(theme) {
 // ---------------------------------------------------------------- words
 
 const statList = (d) => [['Commits', d.commits], ['PRs', d.pullRequests], ['Issues', d.issues], ['Stars', d.stars], ['Repos', d.repos]];
-const projectAlt = (p) => `${p.name}: ${p.description} ${p.language}. ${p.tags.join(', ')}.`;
+const projectAlt = (p) => `${p.name}: ${p.description} ${[p.language, p.focus].filter(Boolean).join(', ')}. ${p.tags.join(', ')}.`;
 
 const unknown = [...config.name.toUpperCase()].filter((ch) => !GLYPHS[ch]);
 if (!config.name || [...config.name].length > 8 || unknown.length)
