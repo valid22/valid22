@@ -105,10 +105,10 @@
     }
   ],
   "links": [
-    { "label": "Website", "url": "https://itsdote.tech", "icon": "globe" },
-    { "label": "GitHub", "url": "https://github.com/valid22", "icon": "github" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/dote10110/", "icon": "linkedin" },
-    { "label": "Email", "url": "mailto:hi@itsdote.tech", "icon": "mail" }
+    { "label": "Website", "text": "itsdote.tech", "url": "https://itsdote.tech", "icon": "globe" },
+    { "label": "GitHub", "text": "@valid22", "url": "https://github.com/valid22", "icon": "github" },
+    { "label": "LinkedIn", "text": "dote10110", "url": "https://www.linkedin.com/in/dote10110/", "icon": "linkedin" },
+    { "label": "Email", "text": "hi@itsdote.tech", "url": "mailto:hi@itsdote.tech", "icon": "mail" }
   ],
   "excludeLanguages": [],
   "palette": "duotone",

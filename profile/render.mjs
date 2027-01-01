@@ -734,14 +734,17 @@ function project(theme, p, i) {
 }
 
 function link(theme, l, i) {
-  const card = new Card(`link-${i + 1}`, LINK, 92, theme, { loop: 10, label: l.label });
+  const card = new Card(`link-${i + 1}`, LINK, 92, theme, { loop: 10, label: linkAlt(l) });
   const { sq, c } = card;
   const label = fit(l.label, LINK - 110, 22, 17);
   card.add(
     `<g ${card.anim('pop', 0.1 + i * 0.15)}><rect x="22" y="20" width="52" height="52" rx="9" fill="${sq[3]}"/>${icon(l.icon, 34, 32, 28, inkOn(sq[3]))}</g>`,
     card.text(92, 43, label.text, { size: label.size, weight: 700 }),
   );
-  range(10).forEach((k) => card.add(card.square(92 + k * 17, 56, 13, sq[0], { r: 3 }), card.square(92 + k * 17, 56, 13, sq[1 + Math.floor(k / 2.6)], { r: 3, delay: 0.3 + i * 0.15 + k * 0.08 })));
+  if (l.text) {
+    const detail = fit(l.text, LINK - 92 - 18, 18, 14);
+    card.add(card.text(92, 67, detail.text, { size: detail.size, fill: c.muted }));
+  }
   return card;
 }
 
@@ -766,6 +769,7 @@ function footer(theme) {
 // ---------------------------------------------------------------- words
 
 const statList = (d) => [['Commits', d.commits], ['PRs', d.pullRequests], ['Issues', d.issues], ['Stars', d.stars], ['Repos', d.repos]];
+const linkAlt = (l) => (l.text ? `${l.label}: ${l.text}` : l.label);
 const projectAlt = (p) => `${p.name}: ${p.description} ${[p.language, p.focus].filter(Boolean).join(', ')}. ${p.tags.join(', ')}.`;
 
 const unknown = [...config.name.toUpperCase()].filter((ch) => !GLYPHS[ch]);
@@ -824,7 +828,7 @@ const readme = [
   ...(grouped
     ? domains.flatMap((d, i) => [row(picture(`domain-${i + 1}`, d, '100%')), ...pairs(projects.filter((p) => (p.domain ?? 'More') === d))])
     : pairs(projects)),
-  row(...config.links.map((l, i) => picture(`link-${i + 1}`, l.label, '23%', l.url))),
+  row(...config.links.map((l, i) => picture(`link-${i + 1}`, linkAlt(l), '23%', l.url))),
   row(picture('footer', ALT.footer, '100%')),
 ].join('\n');
 await writeFile(here('../README.md'), readme);
